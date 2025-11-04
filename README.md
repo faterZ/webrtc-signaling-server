@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # WebRTC 信令服务器
 
 基于 Node.js + Socket.io 的 WebRTC 信令服务器，部署在 AlmaLinux 8 系统上。
@@ -19,3 +20,7 @@
 
 
 
+=======
+# webrtc-signaling-server
+WebRTC信令服务器 - 基于Node.js和Socket.io  A WebRTC signaling server built with Node.js and Socket.io
+>>>>>>> 57a98faa72b6aa644a4a7000c47ed8c6336d05d7
